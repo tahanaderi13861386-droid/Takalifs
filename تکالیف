@@ -1,0 +1,45 @@
+####تمامی تکالیف از ابتدا تا کنون
+###تکلیف اول
+#اعداد فرد از 1 تا 100
+
+"""def is_prime(x):
+    if x < 2:
+        return False
+    for i in range(2, int(x**0.5) + 1):
+        if x % i == 0:
+         return False
+    return True
+for number in range(1, 101):
+    if is_prime(number):
+        print(number)"""
+#################################################################################################
+##تکلیف دوم 
+#بازی حدس تاس
+"""import random
+a=1
+while True:
+    b=random.randint(1,6)
+    c=int(input("enter your num:"))
+    if b==c:
+        print("you win",a,"times")
+        break
+    else:        
+         print("you failed")
+         a+=1"""
+#################################################################################################
+##تکلیف سوم
+#بلایندیت
+import random 
+import time
+from datetime import detatime, timedelta
+
+
+boys = ["ali", "amir", "taha", "taher", "mamad", "gholam", "akbar", "mahdi", "aria", "kian"]
+girls = ["zahra", "zry", "pry", "zara", "sozan", "mry" , "prisa", "sana", "sanam", "fatemeh"]
+boys = random.choice(boys)
+girls = random.choice(girls)
+today = detatime.today()
+random_days = random.randint(1, 7)
+date = today + timedelta(days=random_days)
+date_str = date.strftime('%Y-%m-%d')
+print(f"قرار بین {boys}و {girls} در تاریخ {date_str} تنظیم شد!!")
